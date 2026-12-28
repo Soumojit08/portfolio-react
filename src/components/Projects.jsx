@@ -5,22 +5,17 @@ import { ArrowRight } from "lucide-react";
 const Projects = () => {
   const demoItems = [
     {
+      link: "https://snoplex.vercel.app/",
+      text: "Snoplex",
+      image: "https://picsum.photos/600/400?random=2",
+    },
+    {
       link: "https://medicon-za1z.vercel.app/",
       text: "Medicon",
       image: "https://picsum.photos/600/400?random=1",
     },
     {
-      link: "#",
-      text: "Docs-File System",
-      image: "https://picsum.photos/600/400?random=2",
-    },
-    {
-      link: "#",
-      text: "Blog Application",
-      image: "https://picsum.photos/600/400?random=3",
-    },
-    {
-      link: "#",
+      link: "https://chat-app-soumojit08s-projects.vercel.app/",
       text: "Chat Application",
       image: "https://picsum.photos/600/400?random=4",
     },
